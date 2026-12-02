@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+        
+</head>
+<body>
+   
+    <nav class="navbar">
+        <ul class="nav-menu">
+            <li><a href="#inicio" id="nav-inicio" class="active" data-lang-pt="Início" data-lang-en="Home">Início</a></li>
+            <li><a href="#sobre" id="nav-sobre" data-lang-pt="Sobre Mim" data-lang-en="About Me">Sobre Mim</a></li>
+            <li><a href="#portfolio" id="nav-portfolio" data-lang-pt="Portfólio" data-lang-en="Portfolio">Portfólio</a></li>
+            <li><a href="#contactos" id="nav-contactos" data-lang-pt="Contactos" data-lang-en="Contact">Contactos</a></li>
+        </ul>
+        <div class="language-selector">
+            <button class="lang-btn active" onclick="changeLanguage('pt')">PT</button>
+            <button class="lang-btn" onclick="changeLanguage('en')">EN</button>
+        </div>
+    </nav>
+
+   
+    <div class="main-container">
+        <section id="inicio" class="section hero">
+            <div class="hero-content">
+                <div class="hero-header">
+                    <h1 data-lang-pt="Olá, Eu sou formando" data-lang-en="Hi, I am a student">Olá, Eu sou formando</h1>
+                    <p class="hero-subtitle" data-lang-pt="Desenvolvedor web" data-lang-en="Web Developer">Desenvolvedor web</p>
+                </div>
+                
+                <div class="hero-description">
+                    <p data-lang-pt="Este portfólio apresenta uma seleção cuidadosa dos projetos mais relevantes que desenvolvi ao longo da minha carreira." 
+                       data-lang-en="This portfolio presents a careful selection of the most relevant projects I have developed throughout my career.">
+                        Este portfólio apresenta uma seleção dos projetos que desenvolvi ao longo da minha carreira.
+                    </p>
+                    <p data-lang-pt="Cada projeto demonstra diferentes aspectos das minhas capacidades técnicas, desde o desenvolvimento frontend com foco em experiência do usuário, até a implementação de backend robusto e escalável. Explore os trabalhos e descubra como transformo ideias em realidade digital." 
+                       data-lang-en="Each project demonstrates different aspects of my technical capabilities, from frontend development with a focus on user experience, to the implementation of robust and scalable backend. Explore the work and discover how I transform ideas into digital reality.">
+                        Cada projeto demonstra diferentes aspectos das minhas capacidades técnicas. Explore os trabalhos e descubra como transformo ideias em realidade digital.
+                    </p>
+                </div>
+
+                
+            </div>
+        </section>
+
+ 
+        <section id="sobre" class="section">
+            <div class="about-container">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" 
+                     alt="Foto de Perfil" 
+                     class="profile-image">
+                <div class="about-text">
+                    <h2 data-lang-pt="Sobre Mim" data-lang-en="About Me">Sobre Mim</h2>
+                    <p data-lang-pt="Sou um desenvolvedor web apaixonado por criar experiências digitais incríveis. Com experiência em tecnologias modernas, dedico-me a construir soluções eficientes e elegantes." 
+                       data-lang-en="I am a web developer passionate about creating amazing digital experiences. With experience in modern technologies, I dedicate myself to building efficient and elegant solutions.">
+                        Sou um desenvolvedor web apaixonado por criar experiências digitais incríveis. Com experiência em tecnologias modernas, dedico-me a construir soluções eficientes e elegantes.
+                    </p>
+                    <p data-lang-pt="Minha jornada na programação começou há alguns anos e desde então tenho trabalhado constantemente para aprimorar minhas habilidades e acompanhar as tendências do mercado." 
+                       data-lang-en="My journey in programming started a few years ago and since then I have been constantly working to improve my skills and keep up with market trends.">
+                        Minha jornada na programação começou há alguns anos e desde então tenho trabalhado constantemente para aprimorar minhas habilidades e acompanhar as tendências do mercado.
+                    </p>
+                    <div class="skills">
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Git</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+      
+        <section id="portfolio" class="section">
+            <div style="width: 100%;">
+                <div class="portfolio-header">
+                    <h2 data-lang-pt="Meus Projetos" data-lang-en="My Projects">Meus Projetos</h2>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <img src="./imagens/projecto1.png" 
+                             alt="Projeto 1" 
+                             class="project-image">
+                        <div class="project-info">
+                            <h3 data-lang-pt="E-commerce Platform" data-lang-en="E-commerce Platform">E-commerce Platform</h3>
+                            <p data-lang-pt="Plataforma completa de comércio eletrônico com carrinho de compras e sistema de pagamento integrado." 
+                               data-lang-en="Complete e-commerce platform with shopping cart and integrated payment system.">
+                                Plataforma completa de comércio eletrônico com carrinho de compras e sistema de pagamento integrado.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <img src="./imagens/projecto2.png" 
+                             alt="Projeto 2" 
+                             class="project-image">
+                        <div class="project-info">
+                            <h3 data-lang-pt="Dashboard Analytics" data-lang-en="Analytics Dashboard">Dashboard Analytics</h3>
+                            <p data-lang-pt="Painel de análise de dados com gráficos interativos e relatórios em tempo real." 
+                               data-lang-en="Data analytics dashboard with interactive charts and real-time reports.">
+                                Painel de análise de dados com gráficos interativos e relatórios em tempo real.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <img src="./imagens/projecto3.png" 
+                             alt="Projeto 3" 
+                             class="project-image">
+                        <div class="project-info">
+                            <h3 data-lang-pt="App Mobile" data-lang-en="Mobile App">App Mobile</h3>
+                            <p data-lang-pt="Aplicativo mobile responsivo para gestão de tarefas e produtividade pessoal." 
+                               data-lang-en="Responsive mobile app for task management and personal productivity.">
+                                Aplicativo mobile responsivo para gestão de tarefas e produtividade pessoal.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+      
+        <section id="contactos" class="section">
+            <div class="contact-container">
+                <div class="contact-header">
+                    <h2 data-lang-pt="Entre em Contacto" data-lang-en="Get in Touch">Entre em Contacto</h2>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h3 data-lang-pt="Email" data-lang-en="Email">Email</h3>
+                        <a href="mailto:seuemail@exemplo.com">formando@gmail.com</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">📱</div>
+                        <h3 data-lang-pt="Telefone" data-lang-en="Phone">Telefone</h3>
+                        <a +258 href="tel:+351912345678"> +258 84 123 4567</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">💬</div>
+                        <h3>WhatsApp</h3>
+                        <a href="https://wa.me/258841234567" target="_blank">+258 84 123 4567</a>
+                    </div>
+
+                    
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
